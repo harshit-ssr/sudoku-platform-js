@@ -1,0 +1,13 @@
+.board{
+    border: 5px solid black;
+    min-width: 21rem;
+    min-height: 36rem;
+}
+.sections{
+    border: 5px solid black;
+    align-items:flex-start;
+    justify-content: left;
+    padding: 1px;
+    min-width: 33%;
+    min-height: 33%;
+}
